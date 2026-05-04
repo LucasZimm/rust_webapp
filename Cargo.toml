@@ -1,0 +1,12 @@
+[package]
+name = "rust_webapp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.7", features = ["multipart"] }
+tokio = { version = "1", features = ["full"] }
+askama = "0.12"
+sqlx = { version = "0.7", features = ["sqlite", "runtime-tokio"] }
+serde = { version = "1", features = ["derive"] }
+axum-extra = { version = "0.9", features = ["cookie"] }
